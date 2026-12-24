@@ -1,6 +1,6 @@
 ---
 topic: client-configurator
-amended_by: D906
+amended_by: D906, D-new-plugin-newer-version
 ---
 
 # D254 — Agents are told when Cartographer is out of date
