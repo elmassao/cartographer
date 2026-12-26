@@ -3,7 +3,7 @@ topic: client-configurator
 amends: D254
 ---
 
-# D-new-plugin-newer-version — The update check covers the installed plugins, and only informs
+# D3013 — The update check covers the installed plugins, and only informs
 
 **Decision.** `update notice` and `update check` also ask the git source of each enabled plugin for its refs
 (`git ls-remote`). A plugin pinned to a version tag is behind when a higher stable version tag exists; one that follows a

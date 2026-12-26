@@ -28,4 +28,4 @@ text, from the remote is printed. A credential in the source URL is left out of 
   changes. `doctor` reports a silent source (`plugin-source`) after a day of failures.
 
 `update_check: false` and `CARTOGRAPHER_NO_UPDATE_CHECK=1` turn it off with the release check. Why:
-`D-new-plugin-newer-version`.
+`D3013`.
